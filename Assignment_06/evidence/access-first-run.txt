@@ -1,0 +1,6 @@
+First Access build | native DAO snapshot | LGT / 1
+Expected one row: Stock unavailable. Check with the desk.
+LGT | 1 | Available. 7 left.
+LGT | 1 | Available. 2 left.
+LGT | 1 | Short by 1.
+LGT | 1 | Stock unavailable. Check with the desk.

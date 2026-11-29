@@ -1,0 +1,7 @@
+Microsoft Access Database Engine 16.0 | DAO read-only snapshots
+Database: EquipmentStock.accdb | Saved query: Check stock
+
+Item=CAM  Quantity=4  Rows=1  Result=Available. 4 left.
+Item=MIC  Quantity=4  Rows=1  Result=Short by 1.
+Item=LGT  Quantity=1  Rows=1  Result=Stock unavailable. Check with the desk.
+Item=CAM  Quantity=04  Rows=1  Result=Enter a whole number from 1 to 99.

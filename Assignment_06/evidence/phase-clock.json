@@ -1,0 +1,50 @@
+[
+  {
+    "approach": "Access",
+    "phase": "Setup",
+    "startedUTC": "2026-11-28T19:53:23.769Z",
+    "endedUTC": "2026-11-28T19:55:04.168Z",
+    "seconds": 100.399,
+    "scope": "Check available local design/runtime and create, execute and close a disposable native Access parameter query."
+  },
+  {
+    "approach": "JavaScript",
+    "phase": "Setup",
+    "startedUTC": "2026-11-28T19:55:04.169Z",
+    "endedUTC": "2026-11-28T19:56:18.548Z",
+    "seconds": 74.379,
+    "scope": "Locate Node and browser tooling; check available browser launch paths and version."
+  },
+  {
+    "approach": "JavaScript",
+    "phase": "Implementation",
+    "startedUTC": "2026-11-28T19:56:18.548Z",
+    "endedUTC": "2026-11-28T19:58:05.488Z",
+    "seconds": 106.94,
+    "scope": "Author the static form, catalog, validation and renderer, preserve the first version, then execute a normal request in Chrome."
+  },
+  {
+    "approach": "Access",
+    "phase": "Implementation",
+    "startedUTC": "2026-11-28T19:58:05.488Z",
+    "endedUTC": "2026-11-28T19:59:09.650Z",
+    "seconds": 64.162,
+    "scope": "Author the catalog import and four native Access queries with text parameters, joins and expressions, then run the first database build."
+  },
+  {
+    "approach": "Access",
+    "phase": "Debugging",
+    "startedUTC": "2026-11-28T19:59:09.650Z",
+    "endedUTC": "2026-11-28T20:00:45.107Z",
+    "seconds": 95.457,
+    "scope": "Inspect the actual four-row lookup, keep its transcript, replace the derived join with an aggregate lookup, rebuild and check row counts."
+  },
+  {
+    "approach": "JavaScript",
+    "phase": "Debugging",
+    "startedUTC": "2026-11-28T20:00:45.107Z",
+    "endedUTC": "2026-11-28T20:02:06.395Z",
+    "seconds": 81.288,
+    "scope": "Write and run the browser regression probes on the frozen version, fix feedback and lexical rules, and rerun on the corrected version."
+  }
+]

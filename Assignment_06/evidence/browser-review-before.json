@@ -1,0 +1,67 @@
+{
+  "engine": "Google Chrome / Playwright",
+  "version": "158.0.8127.37",
+  "playwright": "1.62.1",
+  "mode": "review",
+  "location": "review/before",
+  "elapsedSeconds": 0.7320989,
+  "inventoryUnchanged": true,
+  "pageErrors": [],
+  "remoteRequests": [],
+  "rows": [
+    {
+      "id": "R1 edit quantity",
+      "observed": "Available. 4 left.",
+      "expected": "Request changed. Check stock again.",
+      "pass": false
+    },
+    {
+      "id": "R1 edit item",
+      "observed": "Available. 4 left.",
+      "expected": "Request changed. Check stock again.",
+      "pass": false
+    },
+    {
+      "id": "R2 nonbreaking spaces",
+      "observed": "Available. 4 left.",
+      "expected": "Enter a whole number from 1 to 99.",
+      "pass": false
+    },
+    {
+      "id": "R2 tabs",
+      "observed": "Available. 4 left.",
+      "expected": "Enter a whole number from 1 to 99.",
+      "pass": false
+    },
+    {
+      "id": "R2 non-ASCII letter",
+      "observed": "Available. 2 left.",
+      "expected": "Enter a listed item code.",
+      "pass": false
+    },
+    {
+      "id": "R3 scripts disabled",
+      "observed": false,
+      "expected": true,
+      "pass": false
+    },
+    {
+      "id": "R6 plain angle-bracket label",
+      "observed": "Enter a listed item code.",
+      "expected": "Enter a listed item code.",
+      "pass": true
+    },
+    {
+      "id": "R7 first request",
+      "observed": "Available. 4 left.",
+      "expected": "Available. 4 left.",
+      "pass": true
+    },
+    {
+      "id": "R7 repeated request",
+      "observed": "Available. 4 left.",
+      "expected": "Available. 4 left.",
+      "pass": true
+    }
+  ]
+}

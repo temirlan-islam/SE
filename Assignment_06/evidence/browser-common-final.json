@@ -1,0 +1,83 @@
+{
+  "engine": "Google Chrome / Playwright",
+  "version": "158.0.8127.37",
+  "playwright": "1.62.1",
+  "mode": "common",
+  "location": "code",
+  "elapsedSeconds": 0.9587958000000001,
+  "inventoryUnchanged": true,
+  "pageErrors": [],
+  "remoteRequests": [],
+  "rows": [
+    {
+      "id": "T01",
+      "observed": "Available. 4 left.",
+      "pass": true
+    },
+    {
+      "id": "T02",
+      "observed": "Available. 0 left.",
+      "pass": true
+    },
+    {
+      "id": "T03",
+      "observed": "Short by 1.",
+      "pass": true
+    },
+    {
+      "id": "T04",
+      "observed": "Short by 1.",
+      "pass": true
+    },
+    {
+      "id": "T05",
+      "observed": "Short by 91.",
+      "pass": true
+    },
+    {
+      "id": "T06",
+      "observed": "Enter a whole number from 1 to 99.",
+      "pass": true
+    },
+    {
+      "id": "T07",
+      "observed": "Enter a whole number from 1 to 99.",
+      "pass": true
+    },
+    {
+      "id": "T08",
+      "observed": "Enter a whole number from 1 to 99.",
+      "pass": true
+    },
+    {
+      "id": "T09",
+      "observed": "Enter a whole number from 1 to 99.",
+      "pass": true
+    },
+    {
+      "id": "T10",
+      "observed": "Enter a listed item code.",
+      "pass": true
+    },
+    {
+      "id": "T11",
+      "observed": "Stock unavailable. Check with the desk.",
+      "pass": true
+    },
+    {
+      "id": "T12",
+      "observed": "Available. 1 left.",
+      "pass": true
+    },
+    {
+      "id": "T13",
+      "observed": "Enter a whole number from 1 to 99.",
+      "pass": true
+    },
+    {
+      "id": "T14",
+      "observed": "Available. 4 left.",
+      "pass": true
+    }
+  ]
+}

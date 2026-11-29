@@ -1,0 +1,19 @@
+Local source inspection and dependency inventory
+Scope: the four shipped web files and native Access objects.
+HTML-writing or dynamic code APIs: 0 matching lines
+Network or persistent browser APIs: 0 matching lines
+Credential assignment markers: 0 matching lines
+Page asset references: stock.css, stock.js, interface.js
+Node runtime for optional tests: v24.13.1
+Table: Equipment; linked=False
+Table: InputRow; linked=False
+Query: 01 Request inputs; DAO type=0
+Query: 02 Validate request; DAO type=0
+Query: 03 Look up stock; DAO type=0
+Query: 04 Calculate balance; DAO type=0
+Query: Check stock; DAO type=0
+Bound parameter: [Enter item code]; DAO type=10
+Bound parameter: [Enter quantity]; DAO type=10
+Four item names, codes and counts match baseline: browser=True; Access=True
+ACE / DAO engine: 16.0
+Dependency check scope: shipped components and versions. No external vulnerability-feed scan was performed.

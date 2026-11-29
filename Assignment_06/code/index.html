@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Equipment stock check</title>
+  <link rel="stylesheet" href="stock.css">
+  <script defer src="stock.js"></script>
+  <script defer src="interface.js"></script>
+</head>
+<body>
+  <header class="top"><div class="wrap brand"><span class="mark" aria-hidden="true">E</span>Campus equipment desk</div></header>
+  <main class="wrap">
+    <h1>Equipment stock check</h1>
+    <p class="intro">Check how many units are available before requesting a loan.</p>
+    <div class="layout">
+      <section class="panel" aria-labelledby="request-heading">
+        <h2 id="request-heading">Check a request</h2>
+        <form id="request" novalidate>
+          <label for="item">Item code</label>
+          <input id="item" name="item" list="codes" maxlength="255" autocomplete="off" placeholder="e.g. CAM">
+          <datalist id="codes"></datalist>
+          <label for="quantity">Quantity</label>
+          <input id="quantity" name="quantity" type="text" inputmode="numeric" maxlength="255" autocomplete="off" placeholder="1 to 99" aria-describedby="quantity-help">
+          <small id="quantity-help">Use whole units from 1 to 99.</small>
+          <button type="submit" disabled>Check stock</button>
+        </form>
+        <div class="result" id="result" role="status" aria-live="polite" data-kind="waiting">
+          <span class="result-label">Result</span>
+          <p id="message">The checker needs JavaScript. Enable it and keep the four application files together.</p>
+        </div>
+      </section>
+      <section class="panel" aria-labelledby="catalog-heading">
+        <h2 id="catalog-heading">Equipment catalog</h2>
+        <table>
+          <thead><tr><th scope="col">Code</th><th scope="col">Equipment</th><th scope="col" class="count">On hand</th></tr></thead>
+          <tbody id="catalog"></tbody>
+        </table>
+        <p class="note">A pending count needs confirmation from the desk. A check does not reserve any equipment.</p>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

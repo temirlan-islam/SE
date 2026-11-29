@@ -1,0 +1,16 @@
+[
+  {"id":"T01","case":"Normal request","item":"CAM","quantity":"4","expected":"Available. 4 left."},
+  {"id":"T02","case":"Exactly enough","item":"CAM","quantity":"8","expected":"Available. 0 left."},
+  {"id":"T03","case":"One above stock","item":"MIC","quantity":"4","expected":"Short by 1."},
+  {"id":"T04","case":"Minimum and zero stock","item":"TRI","quantity":"1","expected":"Short by 1."},
+  {"id":"T05","case":"Maximum quantity","item":"CAM","quantity":"99","expected":"Short by 91."},
+  {"id":"T06","case":"Zero quantity","item":"CAM","quantity":"0","expected":"Enter a whole number from 1 to 99."},
+  {"id":"T07","case":"Above maximum","item":"CAM","quantity":"100","expected":"Enter a whole number from 1 to 99."},
+  {"id":"T08","case":"Fraction","item":"CAM","quantity":"1.5","expected":"Enter a whole number from 1 to 99."},
+  {"id":"T09","case":"Empty quantity","item":"CAM","quantity":"","expected":"Enter a whole number from 1 to 99."},
+  {"id":"T10","case":"Unknown item and invalid quantity","item":"XYZ","quantity":"0","expected":"Enter a listed item code."},
+  {"id":"T11","case":"Missing count","item":"LGT","quantity":"1","expected":"Stock unavailable. Check with the desk."},
+  {"id":"T12","case":"Case and outer spaces","item":" mic ","quantity":" 2 ","expected":"Available. 1 left."},
+  {"id":"T13","case":"Padded quantity","item":"CAM","quantity":"04","expected":"Enter a whole number from 1 to 99."},
+  {"id":"T14","case":"Repeated first request","item":"CAM","quantity":"4","expected":"Available. 4 left."}
+]

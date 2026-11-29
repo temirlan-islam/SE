@@ -1,0 +1,22 @@
+[
+  {
+    "id": "NBSP",
+    "observed": "Enter a whole number from 1 to 99.",
+    "pass": true
+  },
+  {
+    "id": "tab",
+    "observed": "Enter a whole number from 1 to 99.",
+    "pass": true
+  },
+  {
+    "id": "non-ASCII item",
+    "observed": "Enter a listed item code.",
+    "pass": true
+  },
+  {
+    "id": "plain angle-bracket label",
+    "observed": "Enter a listed item code.",
+    "pass": true
+  }
+]
